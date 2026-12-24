@@ -8,6 +8,17 @@ NetAudit AI is a network security auditing application developed as a proposed i
 
 > **Disclaimer:** This is a proposed implementation based on the problem title, not the official NTRO technical specification. Verify the official requirements before submission.
 
+
+
+## 🎥 Project Demo & Video Pitch
+
+Watch our NetAudit AI project demonstration:
+
+[▶️ Watch NetAudit AI Video Pitch](assets/TRUSTRA.mp4)
+
+**Duration:** 4 minutes 32 seconds
+
+
 ## Features
 
 - JWT-based user authentication.
